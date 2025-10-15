@@ -1,6 +1,5 @@
 #include <stdio.h>
-int main()
-{
+int main(){
     printf("git day2");
     return 0;
 }
